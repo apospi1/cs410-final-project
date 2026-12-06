@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.env
+data/*
+!data/processed/
+data/processed/*
+!data/processed/papers.jsonl.gz
+indexes/*
+!indexes/papers/
+!indexes/fields/
+write.lock
