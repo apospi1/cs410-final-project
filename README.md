@@ -4,7 +4,11 @@ This application lets users search economics papers using different retrieval me
 
 ## Setup
 
-The project requires Python 3.12 and Java 21. Clone the repository, create and activate a virtual environment and install the dependencies using the commands below. Then start the app.
+The project was tested on Ubuntu in WSL 2 and requires Python 3.12 with venv support and the Java 21 JDK. It uses Pyserini to search the indexes and Streamlit to run the web app. Both packages are installed through requirements.txt.
+
+Run the commands below in an Ubuntu terminal. On Windows with Ubuntu already installed through WSL, open Command Prompt and run wsl -d Ubuntu first. Make sure JAVA_HOME points to your Java 21 JDK directory.
+
+Clone the repository, create and activate a virtual environment and install the dependencies.
 
 git clone https://github.com/apospi1/cs410-final-project.git
 
@@ -18,7 +22,7 @@ python -m pip install "torch==2.10.0" --index-url https://download.pytorch.org/w
 
 python -m pip install -r requirements.txt
 
-The index comes with the repository when you clone it, so you don’t have to rebuild it. If you want to rebuild it, see the section below.
+The indexes are included when you clone the repository, so you do not have to rebuild them. If you want to rebuild them, see the section below.
 
 ### Optional download and rebuild
 
